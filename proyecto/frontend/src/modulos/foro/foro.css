@@ -1,0 +1,131 @@
+
+.fondoForo {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  padding: 20px;
+  gap: 20px;
+  background-color: #e3eaec; 
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.primero {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  place-content: center;
+}
+
+.primero textarea {
+  width: 100%;
+  max-width: 500px;
+  min-height: 100px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  resize: vertical;
+  font-size: 16px;
+  background-color: #f5f5f5;
+}
+
+
+.segundo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.foro {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  background-color: #c3bebe;
+  border-radius: 10px;
+  padding: 15px;
+  gap: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  place-content: center;
+  place-items: center;
+}
+
+.fecha {
+  width: 100%;
+  text-align: right;
+  font-size: 12px;
+  color: gray;
+}
+
+.text-publicado {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  width: 90%;
+}
+
+
+.puntaje {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  align-items: center;
+  width: 90%;
+}
+
+.contenedor-lista-comentarios {
+  width: 90%;
+  max-height: 180px;
+  overflow-y: auto;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.comentario{
+    width: 90%;
+    height: auto;
+    display: flex;
+    place-items: center;
+    place-content: center;
+}
+
+.comentario textarea {
+  width: 500px;
+  max-width: 450px;
+  min-height: 60px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+.celda{
+  height: auto;
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  display: flex;
+  place-content: center;
+  place-items: center;
+  flex-direction: column;
+  gap: 1px;
+}
+.formato{
+  display: flex;
+  gap: 150px;
+  place-items: center;
+  margin: 0 auto;
+  width: 95%;
+}
+.texto-comentario{
+  display: flex;
+  width: 95%;
+}

@@ -1,0 +1,51 @@
+.fondo-Registro{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    place-content: center;
+    place-items: center;
+}
+.contenedor{
+    width: 30vw;
+    height: 80vh;
+    background-color: rgb(226, 239, 238);
+}
+.central{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 90%;
+    height: 90%;
+    place-content: center;
+    place-items: center;
+}
+.largo{
+    width: 100%;
+}
+.correo{
+    width: 90%;
+    height: 60%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    place-content: center;
+    place-items: center;
+    gap: 10px;
+}
+.titulo-correo{
+    width: 90%;
+    height: 50%;
+    background-color: rgb(50, 48, 48);
+    color: rgb(255, 255, 255);
+}
+.contenedor-correo{
+    width: 90%;
+    height: 30%;
+    background-color:  rgb(50, 48, 48);
+    place-content: center;
+    place-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
