@@ -61,8 +61,16 @@ export default function Foro() {
             body: JSON.stringify({ texto:textoComentario, idUsuario:Number(idUsuario),idPublicacion})
         })
         const data = await respuesta.json();
-        console.log('comentarioo',data)
-        setComentario([...comentario,data])
+        const nuevoComentarioFormateado = {
+          ...data, 
+          fechaPublicacion: new Date().toISOString(), 
+          idUsuario: {
+            nombre: nombreUsuario, 
+            apellido: apellidoUsuario
+          },
+          idPublicacion: { idPublicacion: idPublicacion } 
+        };
+        setComentario([...comentario, nuevoComentarioFormateado]);
         setTextoComentario("");
     }
     catch{

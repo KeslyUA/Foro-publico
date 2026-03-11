@@ -63,7 +63,8 @@ export class UsuarioController{
         async confirmarCuenta(@Param('correo') correo: string, @Res() res) {
         try {
             await this.usuarioService.confirmarCuenta(correo);
-            return res.redirect('http://localhost:5173/');
+            const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5174';
+            return res.redirect(frontendUrl);
             } catch (error) {
             return res.status(HttpStatus.BAD_REQUEST).json({ mensaje: error.message });
         }
